@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="ThemeOverlay.LifeTicks.Splash">
+        <item name="windowSplashScreenBackground">@drawable/ic_splash_background</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/logo</item>
+        <item name="postSplashScreenTheme">@style/Theme.LifeTicks</item>
+    </style>
+
+    <style name="ThemeOverlay.LifeTicks" parent="ThemeOverlay.Material3">
+        <!-- Placeholder if needed in the future -->
+    </style>
+</resources>

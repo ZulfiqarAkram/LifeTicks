@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/dailyLogFragment">
+
+    <fragment
+        android:id="@+id/dailyLogFragment"
+        android:name="com.example.lifeticks.ui.daily.DailyLogFragment"
+        android:label="Life Ticks"
+        tools:layout="@layout/fragment_daily_log" />
+
+    <fragment
+        android:id="@+id/manageActivitiesFragment"
+        android:name="com.example.lifeticks.ui.manage.ManageActivitiesFragment"
+        android:label="Manage Activities"
+        tools:layout="@layout/fragment_manage_activities" />
+
+    <fragment
+        android:id="@+id/statsFragment"
+        android:name="com.example.lifeticks.ui.stats.StatsFragment"
+        android:label="Stats &amp; Reports"
+        tools:layout="@layout/fragment_stats" />
+</navigation>
